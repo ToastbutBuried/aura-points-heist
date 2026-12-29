@@ -9,10 +9,10 @@
 
 ![A guard in the villa, and the Golden Toast in the vault](images/heist.jpg)
 
-> **0.2.0 is an untested release.** The six new classes went out without a final test. Expect bugs, and keep a backup of your world.
+> **This is still a test.** The classes have been tested with bots and in one real client, not yet by a group of real players. Expect bugs, and keep a backup of your world.
 
 ## Install
-- Minecraft **1.21.1**, **NeoForge**, and **Aura Points 6.0.1** or newer
+- Minecraft **1.21.1**, **NeoForge**, and **Aura Points 6.0.1** or newer (6.2.0 for the Duelist's impact frames)
 - Download the jar from [Releases](https://github.com/ToastbutBuried/aura-points-heist/releases) and put it into `mods`, on the server and for everyone who wants to play
 - Friends without this jar can still join the server, they just can't go on a heist or pick a class
 - It does not update itself
@@ -43,7 +43,7 @@ These work everywhere, with an empty main hand:
 | **H** | pick up a mob, a friend or loot, and put it down again |
 | Left click while carrying | throw (hold it for loot) |
 
-## Classes (new in 0.2.0, untested)
+## Classes
 Pick one with `/class`, or none. A class is how you fight, next to your aura. Each has 3 levels, opened by doing things with it; levels bring new moves, never more damage. Classes rest during a heist and in the arena, duels, waves and rifts.
 
 | Class | Needs | What it does |
@@ -53,7 +53,7 @@ Pick one with `/class`, or none. A class is how you fight, next to your aura. Ea
 | Monster Hunter | axe, sword or bow | studies an enemy, then breaks its weak spots |
 | Field Cook | food and a campfire | cooks dishes and throws them to friends |
 | Loot Goblin | an empty hand | picks pockets |
-| Duelist | a sword | parries just in time and strikes back; parried arrows stop and drop |
+| Duelist | a sword | parries just in time and strikes back; parried arrows fly back at the shooter |
 
 ## Commands
 | Command | What it does |
@@ -67,7 +67,8 @@ Pick one with `/class`, or none. A class is how you fight, next to your aura. Ea
 Settings are in `config/betaidea.json`; `/heist reload` loads them again (operators).
 
 ## Not tested yet
-- All six classes together, and Bulwark and Duelist as a whole
+- The classes with real players against each other, and with real lag
+- The Duelist's warning glint is sometimes wrong or missing
 - Together with Punchy or Not Enough Animations, which also change your arms in first person
 - With shaders
 - With more than 2 players
