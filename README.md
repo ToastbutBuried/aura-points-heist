@@ -9,12 +9,12 @@
 
 ![A guard in the villa, and the Golden Toast in the vault](images/heist.jpg)
 
-> **This is still a test.** The classes have been tested with bots and in one real client, not yet by a group of real players. Expect bugs, and keep a backup of your world.
+> **This is still a test.** It has been tested with bots, hardly by a group of real players. Expect bugs, and keep a backup of your world.
 
 ## Install
-- Minecraft **1.21.1**, **NeoForge**, and **Aura Points 6.0.1** or newer (6.2.0 for the Duelist's impact frames)
+- Minecraft **1.21.1**, **NeoForge**, and **Aura Points 6.5.0** or newer
 - Download the jar from [Releases](https://github.com/ToastbutBuried/aura-points-heist/releases) and put it into `mods`, on the server and for everyone who wants to play
-- Friends without this jar can still join the server, they just can't go on a heist or pick a class
+- Friends without this jar can still join the server, they just can't go on a heist
 - It does not update itself
 
 To remove it: run `/heist stop`, stop the server, delete the jar.
@@ -30,7 +30,7 @@ To remove it: run `/heist stop`, stop the server, delete the jar.
 Rooms, loot and patrols are different every night, and each night has a twist. You earn cash (never aura points) for trophies and three extra techniques.
 
 ## Bare hands
-These work everywhere, with an empty main hand:
+These work during a heist, with an empty main hand. To have them everywhere, set `CLASSES_ENABLED` and `CLASSES_BARE_HANDS` in `config/aurapoints-classes.json`.
 
 | Input | Move |
 |---|---|
@@ -44,22 +44,12 @@ These work everywhere, with an empty main hand:
 | Left click while carrying | throw (hold it for loot) |
 
 ## Classes
-Pick one with `/class`, or none. A class is how you fight, next to your aura. Each has 3 levels, opened by doing things with it; levels bring new moves, never more damage. Classes rest during a heist and in the arena, duels, waves and rifts.
-
-| Class | Needs | What it does |
-|---|---|---|
-| Bulwark | a shield | stores hits blocked just in time and bashes them back, leaps in front of friends, throws the shield |
-| Freerunner | nothing | slides, vaults, rolls off falls, runs along walls |
-| Monster Hunter | axe, sword or bow | studies an enemy, then breaks its weak spots |
-| Field Cook | food and a campfire | cooks dishes and throws them to friends |
-| Loot Goblin | an empty hand | picks pockets |
-| Duelist | a sword | parries just in time and strikes back; parried arrows fly back at the shooter |
+Since 0.4.0 the six classes are part of [Aura Points](https://github.com/ToastbutBuried/aura-points) itself (6.5.0 or newer), as an addon that is off by default. All about them: [docs/features/classes.md](https://github.com/ToastbutBuried/aura-points/blob/main/docs/features/classes.md). Levels and stashes from older Heist versions are taken over on the first start.
 
 ## Commands
 | Command | What it does |
 |---|---|
 | `/heist` | the board |
-| `/class` | pick a class, see its moves and your progress |
 | `/heist cart` | stuck? Back to the cart |
 | `/heist leave` | go home |
 | `/heist stop` | ends the run (operators) |
@@ -67,8 +57,6 @@ Pick one with `/class`, or none. A class is how you fight, next to your aura. Ea
 Settings are in `config/betaidea.json`; `/heist reload` loads them again (operators).
 
 ## Not tested yet
-- The classes with real players against each other, and with real lag
-- The Duelist's warning glint is sometimes wrong or missing
 - Together with Punchy or Not Enough Animations, which also change your arms in first person
 - With shaders
 - With more than 2 players
